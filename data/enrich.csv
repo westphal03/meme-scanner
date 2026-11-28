@@ -18159,3 +18159,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-11-28T13:40:37Z,DUJwCMbcuwvbwJrvdDjoBZTNoxV5Txm3n7QhyePCAZwT,5FTWmofkew1GS6c4VFVG1GH4888uzSoxY6EcHL7ypump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
 2026-11-28T13:40:37Z,AWTxvihtBxWXexDdfZXrJ9XemYCXF9prCzgz6qWAuDFe,94f542aCPWe6gJZw8cnU3CQeDTT7KqYW7MHRkrtJpump,1,ok,43.0,Single holder ownership|High holder concentration,0,0,50.1994216147294,50.1994,100.0,0.0,0,0,1,0,2,50.1994216147294,50.1994,2.0,pump_fun,Pump.Fun,0,,ok,0,0,,0,0,0,0,0
 2026-11-28T13:40:37Z,8CVHM4jk95vMos9aPF79GPiRo8tRA4DmF89AtTvJzeoy,XDM7SGhZMatBCiRcN39cWG3CuH8QKAdJtrkW7rypump,1,ok,1.0,,0,0,29.5637985088479,43.2017,100.0,108014089573715.0,0,0,0,0,20,10.8014089573715,13.9147,99.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-28T13:51:25Z,Eu7LEJqRBFrJKdP5YsV8rc3v85FEnNpDDhhVkS35BnBJ,2VFZ3ZgQ1JGdtZGepkyJv5vjLgTGpoewhuJKCwyPpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:51:25Z,DxDpxaB4RDgQ2DscPtBpapTYSPvQ8fJW91WfXUL4jt4Y,6zzQ6rKELtSpahssLeBrKxZztpSK1nANFyfNsuTs7Fac,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:51:25Z,3r7Zk4W6jfNX8odLcQS6AceeM91sWxorjPNVtdWXQ2qy,HrQYuQ9SbY8f9zBh21BZmgr1j92Mg4a9bricmkCbjcWM,1,ok,29.0,Low Liquidity,0,0,92.0181893576661,96.6506,100.0,0.0,0,0,1,0,20,92.0181893576661,93.0162,913.0,meteora_damm_v2,Meteora,0,,empty,,,,,,,,
+2026-11-28T13:51:25Z,23JtHwBMeDbdE55YZA74LPoYghDDbS3VjgtLZDoeLPXQ,EoLENsLozD9s5ogQNbsRWN1spDXvoL4ir2Gv8zgRvrSq,1,ok,1.0,,0,0,98.60013610412331,100.0,100.0,0.0,0,0,0,0,18,0.8476955270165,1.3999,18.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-28T13:51:25Z,3R7av5MFr8nKa6Z5eMbH9RJtTm5mxC92u9S7qmgzoszw,HaPqK1jvhnLiJTdatcyJkwBoRbVC4hupmwpYbRC5pump,1,ok,43.0,Single holder ownership|High holder concentration,0,0,51.5316784390614,100.0,100.0,0.0,0,0,1,0,6,51.5316784390614,51.5317,6.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-28T13:51:25Z,GCo3ig5giq8PmXz74i6fPAXXhfqHGtj6gqWvDH5w1p9W,32v9nriRddFCK5CQKSgLxotkc2gMVftQpm7PYRGcpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:51:25Z,4VkdWmvS7XykjgK3B6aMmc7b1BCymmtCH2Lp1qRvhB5B,99vJ2HLoa2bpHNu4HkJMt8BRevChiJy5CXneZfsLpump,1,ok,43.0,Single holder ownership|High holder concentration,0,0,50.452964710102755,50.453,100.0,0.0,0,0,1,0,2,50.452964710102755,50.453,2.0,pump_fun,Pump.Fun,0,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:51:25Z,3hDE6MzMnu5P2gqh5yL97F2tk6gYUZiPRTXShkGfRp8n,FKAw7DHxmx2ut7zC2dLRpt4PiFKYqbDpXdh27Nadpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-28T13:51:25Z,3UkmHsZvWMen2ZvLKx5UkDH46sN6tk7yn5wDbjSby3So,7qsRxszduLDMmaYYVUVZ4Wciwdv3WPbndbBiFEiocNUR,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:51:25Z,2dsgbDfjuUAK7QxUBmDsicwvWRXj8dVp9Qj8jtDma8rA,9AWpaf1Zed861s7rNLF8oUJTaLrer9JCroiVhScJRVt6,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:51:25Z,9NiKAncvJS5DngwPXuNoxgpcP4TsDRiKictSgitwee2G,8LexA7YyNGFnQsqQC2R2w9Qqq294UmBHDvVntYCg7srQ,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:51:25Z,6L6vBnonJ281tUtEDFeKQyk2H2Z35XUWCCxg2MpfbQMP,Bs2k3By31t4fJjTfmCrYgnFYAKbJ82PBzPGCt8eGpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
