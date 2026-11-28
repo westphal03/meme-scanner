@@ -18135,3 +18135,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-11-28T04:31:40Z,FmTrmSUpngY8RencxBfFiqJxYLdbXfTA4816N9H4XAsT,BfdujgpZzG6Ekr4vFGaeWQPpC5a9TEc3TAgqcKSvMves,1,ok,34.0,Low Liquidity,0,0,73.3091562369422,97.1657,100.0,68955384866571.0,0,0,1,0,20,10.465745020627299,24.0362,106.0,meteora_damm_v2,Meteora,90,,empty,,,,,,,,
 2026-11-28T04:31:40Z,7JNYNEF3iLuc23KGydEP4PcR78kfVrZk3kCrnh7TrjBf,4gTp9SVnmisdgGa1gYJZaTUr8QfGRRZ6Mr56yWuipump,1,ok,1.0,,0,0,0.5224397217945,0.5224,100.0,5224397217945.0,0,0,0,0,2,0.5224397217945,0.5224,2.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
 2026-11-28T04:31:40Z,DAhNcKwatt4ffuR8DHBNHFPcJyqpDB95HNPsVKmxhg2R,AN7xFyZav9C5fVEt9MYHxjd5Z7oQZbDps2Nguvwpump,1,ok,1.0,,0,0,0.0008307644656,0.0008,100.0,0.0,0,0,0,0,11,0.0008307644656,0.0008,11.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-28T13:29:46Z,9unKXsXVwYmNZCVadvkXck34ph9eXc3neGe9Zzpr3Wx6,55ugyAJ1tnYPYTtaZB35mnot74dx7cTP7kQcqEYhpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:29:46Z,9gdseyHjwqW53jJcHSxtcEbbNebrfFoUCNJXVnVmZcPr,4LVFPoafFEzczunkKroyFEcdbCexgSx2pRKncAy1pump,1,ok,1.0,,0,0,50.7424389415659,50.7424,100.0,0.0,0,0,0,0,5,0.0,0.0,5.0,pump_fun,Pump.Fun,0,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:29:46Z,C82vz2jvbyTWW1pgYwNeg7fPhTQh7G6U8g7yZ3RdkLFr,F5d1sGBQpRtsNTjDqPRLokcMmUPQ5vdj1HTbTr15pump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-28T13:29:46Z,FxcyzwdJYjHvYceuifrZBDLyEDtLziEvBCzL4NispBMZ,GyezYmVjffRBYF7qnLkiq7hG8Rx5T4TxacSJr863rH3t,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-28T13:29:46Z,E2VYoXkb8YdrX1LhPifWV1sRCuTjfrTtSGV9Xh5xFhWx,6g3TQKKx2HHTJo8DzXZzYxtFZtLPE6gizZBY1Duvpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-28T13:29:46Z,AyZTtBXHFR43VtjYxXyKEBQeaYvbYLLsrqYH8s1joxVw,Ec52KMxXWaDW2UPaPWndrwrsDoa6PQ7K8NKGtt3Qcj8i,1,ok,27.0,Low Liquidity,0,0,90.0262018935247,96.0037,100.0,0.0,0,0,1,0,20,90.0262018935247,93.1415,98.0,meteora_damm_v2,Meteora,0,,empty,,,,,,,,
+2026-11-28T13:29:46Z,3QR6xH5RMoHv8qDnYPFmfF587nsWgXeFynsTNRJSKQGh,g3zx4hZxaqycbiNwNgDLvNyMEdQqXfRt8EdNk2aLfXt,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-28T13:29:46Z,5gbHuCFdkwViAxnKTZ9bcvfLxMrFcTbAmMs3PcaMP95U,CofEhSpfBq7p39QRfdq79rZPL2Bo2Extp2vuJBDS1CnL,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,1
+2026-11-28T13:29:46Z,D2SWgMveW7CjNLgTfReh1oUcTZPaxCy67Y3VBTy7Re2w,Ej73t1tvrDdBE8QbeRE3SpA48foZgRqEJi5bm1F5pump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-28T13:29:46Z,BTWLwXKArkjYWJDQyu4YChPwnzfEwXc8u2uCENQPLucU,FT6V8sQPpYnKB23wKuy6C5KCUvWfCtgRcW3Ro1m4pump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-28T13:29:46Z,2qYvW6JUGPSipbMfw8ucwCWNqyXBnzE2aGnMxzDvyZcB,BAhYSKuw7xeNZZ24ikTQJUKMiuwa2SwEXUS1uCmspump,1,ok,1.0,,0,0,0.007231730670949999,0.0072,100.0,0.0,0,0,0,0,3,0.007231730670949999,0.0072,3.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-28T13:29:46Z,Gox25QWngrnn8xMaToUU46XAyP2nhrCeF5H6TsV2xqoF,DP8Y6YVSPECT9Vw921dv9gWHTjhAHvh17juBqqe9pump,1,ok,40.0,Single holder ownership,0,0,50.018321366422846,100.0,100.0,0.0,0,0,1,0,4,49.98167863357715,49.9817,4.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
