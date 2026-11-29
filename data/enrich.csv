@@ -18267,3 +18267,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-11-29T11:06:26Z,EqwU2bPGv8HUFN4YFyqT1ESGwCcNBCZeSkE4naXfLP71,FdTdQkbnFjixjwEYCWpHHLKnBR1N1JSV412qr9BYpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
 2026-11-29T11:06:26Z,GGNu8C2m4436NioYkLRbqvNxEnsa1RokXmZbKL1w9Xoa,3wEZSsy5QpwCjCgFtkLLcYn1joHRWxyBeopQcXGmpump,1,ok,1.0,,0,0,99.78878355996909,100.0,100.0,2112164400309.0,0,0,0,0,2,0.2112164400309,0.2112,2.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
 2026-11-29T11:06:26Z,6t6YG7QeHhGurooZxHd5TtGL5FYwXjEpMqvqJVrfnbnh,B9s7jUEccNoiFDAEazX8CqVsq8PaexCFiJYNVYfQpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:07:08Z,E43CfQJc5iUDRbc7yWiZdBRt9qmL2Bs7UkCQfrjtePLj,J7d254cCd1tG1Bv6CzVfRjPQY8PTMGSxswQ7haAopump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:07:08Z,JC7LUmL1cDoPjf6U3xVdaapDtCM2qWL2JSHgBtThVMNg,E3kKcTs5BfdxZZAWeRW1tKnEKVgPCRP8BD6tRp28pump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:07:08Z,BiQoU8ZrsM9RMx2Ae1caz3bXxRReVmXNMveS1FLmNPyA,7n2PSdm7d1CvaftVNdongmNN7tfXYQki84s6C3zNv1Cy,1,ok,52.0,Large Amount of LP Unlocked|Low amount of LP Providers,0,0,94.37423480543389,98.0169,2.5991593139076423e-11,0.0,0,0,1,0,20,0.48590479896860145,3.9226,540.0,pump_fun_amm,unknown,0,,empty,,,,,,,,
+2026-11-29T19:07:08Z,BEZpSewoieoD7ovrtFNnPPSKqJXfhStueVWYwfJRxgpn,ywoeeB6Vc3peJqwZS3VA46fdEd8RKbuQxgySEB6pump,1,ok,1.0,,0,0,100.0,100.0,0.0,0.0,0,0,0,0,3,0.0,0.0,3.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-29T19:07:08Z,7dDA8WYj6ZPRAxr2feUQZ39Q43dL3HWUhxbWKDfZp51F,B28YUvr6tNHRiMhibAw5YXj2zBUfM61oPLgHuhRSpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:07:08Z,6QCWQjrn91X9PYkSR7qsEfAdALXHoj8GEM8JEU9kbfdv,CuoE5jFLjhyPav2jc7zJiJtyDrg6JhuTdqMR3g3Ypump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:07:08Z,CtnFR3yjTjskaJTpvdk4zufiKoxG84AcREh1npFnSGMv,ALaWKjv26QRTHiKYpC73QPvGEciF9gdjEoTtAuqGjj86,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:07:08Z,Apgdd995o1rMFPigYQUhdi8SCzcaShjLjNUVWZxoxeC2,GGsHdf794gSNgDJzKc8CvyyxqARPYVvS1uza5SH2RamX,1,ok,1.0,,0,0,100.0,100.0,100.0,0.0,0,0,0,0,1,,,1.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-29T19:07:08Z,6RD4C2H8JvxcHptNRivonJ6Td4feJ3nvMGS3p1WPUdEy,DRXiMuGacmEoUAqkx6c2f4ba7kUPfXFLYXgjpAkUvbBz,1,ok,1.0,,0,0,100.0,100.0,100.0,0.0,0,0,0,0,2,0.0,0.0,2.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-29T19:07:08Z,668MdGeWR7CS8R9Th346SDgXhBMsefxMRzaDmWUR45d9,DQvf2W4ymDPTrtDZ2bXoJbwZMMPgv827znoaTvXzpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:07:08Z,AiVoKRYAvrVgSsvT3WWjwLnMW2fecmN7Duozbj58xZXm,9z9rYztWkHSmdLT8UCbLyQ7HRs6CgQTbro5m65nsAyfn,1,ok,52.0,Large Amount of LP Unlocked|Low amount of LP Providers,0,0,86.9755842459894,92.6195,7.141778489984105e-10,0.0,0,0,1,0,20,0.8824628530462999,6.0326,366.0,pump_fun_amm,unknown,0,,empty,,,,,,,,
+2026-11-29T19:07:08Z,72qj3J9sa9CcpCCcpYfV9kwM3ZnHKBc989tAzYp5yX8N,DmauUbNk3miYsB7ubhjUM56qgBZD5NYWe3GD9Syfpump,1,ok,68.0,Creator history of rugged tokens|Single holder ownership,0,0,61.24482796391655,100.0,100.0,2111106173040.0,0,1,1,0,8,38.64961672743145,38.7552,8.0,pump_fun,Pump.Fun,0,14,ok,0,0,,0,0,0,0,0
