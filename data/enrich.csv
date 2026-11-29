@@ -18243,3 +18243,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-11-29T02:53:21Z,EaJ7fkDVm6g7ETuEGAbweAVWAx594BFYWzuZqAvzTqUG,HK59ZaTtoSMMHZstquVRfq3ADmkUfEiK6qb4KYQfpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
 2026-11-29T02:53:21Z,G8QxaeMCLoUvw3p2QfhSc3pPH7pmVwptJaHzunEm1o4u,5Hz6Zd9ru2qTjx8vjxSWGt9N1cu3ZjdGSWWoktTBpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
 2026-11-29T02:53:21Z,EW8znzhKmxBpDTGeiWKMcBDQ1E5mTPnYrfdgq2Z4dkfU,2eLJsyNyMd7sKJQWHJCTEKfXPt3NPgz4f1SSUeDGpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T10:55:00Z,ESRW3vxw1nCdr4TQT8P4myjhGTYzohEHKnWTQR9TvTkg,8avZKzXx6GJjTjuf737jinAyjZ3Lc4z5vAaFBTMUXKRW,1,ok,52.0,Large Amount of LP Unlocked|Low amount of LP Providers,0,0,80.094799874206,99.1719,100.0,0.0,0,0,1,0,20,80.094799874206,85.87,135.0,pump_fun_amm,Meteora,0,,ok,0,0,,0,0,0,0,0
+2026-11-29T10:55:00Z,76MW6GErxV7vqyFy2cgFLz4ZK9BNxr4o8HhJDonK9dwW,6nYNJzQKAbQxPFoa9vJa2n2sg6Hcuo8XydCREbP8oyfY,1,ok,1.0,,0,0,99.99999647340681,100.0,100.0,35265932.0,0,0,0,0,2,3.5265931999999997e-06,0.0,2.0,pump_fun,Pump.Fun,0,,ok,0,0,,0,0,0,0,0
+2026-11-29T10:55:00Z,AxUhv211RzsPLw44Ud2Yw8F9ZmLxQFiw3e6oox14AvZR,C8jWxAVTCUHroPCTuhW3GQ6kEjHo5ZCaRNvubyyZqgxQ,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T10:55:00Z,GbUM3FaCwVcfMEPvkLx3DwxnkSTGmzSe8amn6mzk2Q8p,BcBatqCJUqNib1q6xcpG9rjNHpqA4ULEeQfHfZXYxFkc,1,ok,52.0,Large Amount of LP Unlocked|Low amount of LP Providers,0,0,96.62449810446431,99.2122,6.809418610878436e-10,0.0,0,0,1,0,20,0.5561772841954227,2.5929,21.0,pump_fun_amm,unknown,0,,empty,,,,,,,,
+2026-11-29T10:55:00Z,B7k9NTrMqfdXbNRGA7Gra4vC2uUBS7h1gCZ6DkcyCH6Q,8ZzYUNo6ZjZ6g6AQYD5onE16aCJzE2qhvSkk83DfueBB,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T10:55:00Z,FdEYTmofzQZmaCbLzrmEiNLtyiTbKr8dgxpzGAJnJYJg,FvbpEAVCqt5q3ZCwVSaiyX93uCT4M9uShHvECQ6Ypump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T10:55:00Z,55kbA5Y33XUtfP5KvcJe6o8e6235iCWJeK2Ki5VzjUsG,FMEb9CpPMzsXZq6xzimptDebrq9UMjtZpqHCRW8wpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T10:55:00Z,HCR471h9ENskXUZx9Mhd7yAEQSK7RhTERM5iB6h5q362,Ei6XebZAAaSD469mSEaqi53BPGTMigZjdkJQwgE2pump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T10:55:00Z,Gpvz2922eq3Mp943iT324JwCeS3VwJCimjHvvJnrkAEa,GLgWfZC8q9dcZUuekBJ5JnPYZubz7hq22Cwepw2Wpump,1,ok,40.0,Single holder ownership,0,0,52.4222400456989,100.0,100.0,0.0,0,0,1,0,4,47.5777599543011,47.5778,4.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-29T10:55:00Z,CNyTRtAJeJA7h9r2fUXYawXzXy5jv2fm3cubiUdhio6e,H6ex8xZmELhiE3ipX8bye1J6uSCyuvgmBfUWp3txpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T10:55:00Z,BVt1CbtuQJKPE7yaaMgsXrcSe1BzHmHwvZRtibeBLtXB,kVtU31hrQhRLtYZYGu4jE3WQJnZEws1jT1nSjeapump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T10:55:00Z,CbuJG8AMVKrbDGoLypELVgWz95JwopgUC7TiTjrAeWdP,38uEK6FLPeMoY9mNrpfYzFLf5LBEvUrrAkoWuKmSpump,1,http_400,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
