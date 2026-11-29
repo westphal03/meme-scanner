@@ -18291,3 +18291,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-11-29T19:18:21Z,7SYcazozrj2r532w2K4z48Aj1aWSwiBUBDqia71WbyqT,HgSShVfwGWCorS1WBhnqmgCV7TP1QgXzhAYQeXHVpump,1,http_400,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
 2026-11-29T19:18:21Z,GHrziXFtZrN1APgTq7Y2GPKwpSaPFa69Su327pXNsrgk,8vbNYTD5nJNfGx2w7rdvBKth7AwkVUS4YaixzM2AfqoV,1,ok,34.0,Low Liquidity|Mutable metadata,0,0,99.8593967021602,100.0,,0.0,0,0,1,0,3,99.8593967021602,100.0,3.0,,unknown,0,,empty,,,,,,,,
 2026-11-29T19:18:21Z,2ynVNuPQm1yXJ6bvHQTKSbqW2n5dF97SkXwSywRpi89p,2oXsggWs9otP7ZMnNiYGwYDV36iDoambEgVmPFyopump,1,ok,1.0,,0,0,100.0,100.0,100.0,0.0,0,0,0,0,4,0.0,0.0,4.0,pump_fun,Pump.Fun,0,,empty,,,,,,,,
+2026-11-29T19:28:34Z,3d67yq9dpHfJatnGFATcXfjTUa4oSNgbak5q97MyovB7,3Eu51Gyy3xLvS55i2BaqbX8iakGQF4hfbyXHPseAv8yp,1,http_504,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:28:34Z,CCWY2ggN4ZkAE4vzsP38FgKhLQ5CC1QdTsCc7vnreyrF,DSGmsohZYdjfbanTuNnnhBrwutXKPEpYTFpaFtgo7v4V,1,http_504,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:28:34Z,4hDKdYPGDCVcNzHEQ78ejLyyqrFRL5abA9t8NYVsFfM9,2aqkzBd9ZuhRVvViUZbAHNzDXVmYgrwqPaLqGCM1pump,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:28:34Z,4uR297JaV3SMHyCj5iKRorL5qETBnCpH1jkhrwQ8ghCa,4AmKzamsQQR2NTAQaTsd4kEVe7q8XnvRzqsVf4SaTdaE,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:28:34Z,CGerqFZUFER1WdQ1AxA7VDHprxFY22k36jBBXcQKkTLi,ARg4khirMH2WgLZ5ehC6xBzDBP5bGFztTksxiyYMpump,1,http_504,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:28:34Z,BxEPeHymZUQy56U4esnFnvCbbiA5NNDbgiSMxtku2Yxp,DPWVhM5Y4E1KC7HCFB5NZsoFrHpaLfSm4aQCSbotpump,1,http_504,,,,,,,,,,,,,,,,,,,,,ok,0,0,,0,0,0,0,0
+2026-11-29T19:28:34Z,823uVYu5CJbARUgE7Cz5zfM9QuABsZhCTHJx2uBa6ZoU,67V2p4UsoA2x9wMfyT5KkwYsPGvYLLi7WqLbBh91pump,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:28:34Z,Ak4T5jN1EhYiyztt1oAwknPh9nvhXojanQqGCAHdwS9L,B8MBaDAq9nziho887EvevT8iEfZs6LFh38r7aYyTpump,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:28:34Z,9hi6CzxLPNwNVo1jfwYY19VthanPVvE7aV44QRGp8Cx4,CtXxvi7QXXkg5ZtxV2qDDNCi4YSjVarS2je6kthhfvZZ,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:28:34Z,A2H9sNMgTyYTcgPxkSfyJXZcAm6oF3tyxaCoS7MdesZq,KAT6K4LbSeKTqeCpzJYcuJvfaw4KwGw3MB2rR57pump,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:28:34Z,53VKKcp44Uwybpga7eEs74pHpgXJkuTcxAXbkQxALhhr,Gr75PSDqiNpzSdHEob9SAVeMXQ6gbNQTSmWJzMQJJej2,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
+2026-11-29T19:28:34Z,4TJxUjEZ2T8ktBc82rysqDubD9V9K38Px7jJ87MahAGu,AnYBt84Fg8yKL4fxBGzpRyT1Jnzt9QZNk8uyxNiqUSWQ,1,http_504,,,,,,,,,,,,,,,,,,,,,empty,,,,,,,,
