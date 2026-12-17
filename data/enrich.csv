@@ -19983,3 +19983,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-12-17T17:11:36Z,8j1gFFRgAuinuFCFG25iW5koMbHZVkWobh6xqFxYywMs,82xihtMMMttvWMDoqb5YuuyRpv2i6Wdu8gxpEwzS3X2H,1,ok,36.0,Low Liquidity|Missing file metadata,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
 2026-12-17T17:11:36Z,EGu5AqoxWR4iBnq3JPmDUdwFReBRqATMp8kDXPfJwonb,3c1GW6kFkVKfqsy56arNAEorihmqJ3anZecdrymNpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
 2026-12-17T17:11:36Z,5rFM9e9weNV4vobwUUKoRhe6GScVVzjLiHnmn48wD333,HY3ZrK7VS2YcBKwVqAuAWWgA8a3JqDbY97SnEkPCpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,9jfmEHX26yqNG3Sf9DMmQAY5Q36so1BQdmucqmxniVz3,2qWZPqSzLn56iVAcuPXzb5ewcPLT8FDtdHkxtXSfpump,1,ok,40.0,Low Liquidity|Copycat token,0,0,,,,0.0,0,0,1,0,0,,,0.0,,rapidlaunch,0,,ok,0,0,,0,0,0,0,0
+2026-12-17T21:05:38Z,4XG6nrcfjT7NFuvFJG7EmHqb38WPuD3vxECFxCVrNmRd,KYPXBZmCnYNQq9fqQH4EmdF9NA53cuAEiaoPwNjpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,ok,0,0,,0,0,0,0,0
+2026-12-17T21:05:38Z,HBjtZDFtUVbuZe8ofQ7ngn7gBVUmgyTVeUCbB5pWSpPR,H2KpVEJoPzF5p5CtD2ep9pTfTP9mmt2LkVX4RxyNpump,1,ok,40.0,Low Liquidity|Copycat token,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,BsvsuHjpx3mdnAgNfakgwHY9aK5eoNYRjYboJ7cVSFUL,3XMNGsGRvSpZNeFSoqMwZmMSqFUnonSZGEjQXJMmpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,7kah3GNq4t1TgYWWKKAnrpFxThK1J7bprJQVaUXGFJmC,8Lcyxq7eo6hhER69HE6ST1Aqkj6XRcFCUKbtW1Cnpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,uxento,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,BFq7MqNLwmXeZKvk791cyGDS4JBNfrLfwjcLiuaQr4yP,BuQL7scKVR1BhU7Fr1NBbdKgfZuLKmyNVBZsK7gYpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,BWQgnEUj55r7NrF5N7RJq8QXt9CDsZwT7C6PH8XTynQ6,4AfzKnM4sPxYEq2eget1gQXwh4Z9rN7mMAoo9QmXpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,EJyDeLzUzBraddJg6kgj841ecUBCk5beB2vuZatt58mT,C8LmT3G4F6CrrJJGeJn9zBudUgaam9dhFjFguLu5KbuX,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,ok,0,0,,0,0,0,0,0
+2026-12-17T21:05:38Z,69YuZXRQZAaTL273w8mTCc57KnHxcTFNidYzGsdr7F5x,BbXcjhm4utKZetPtrpBXKLNhfPr5vR9PqSuPRUmbpump,1,ok,40.0,Low Liquidity|Copycat token,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,ok,0,0,,0,0,0,0,0
+2026-12-17T21:05:38Z,xkwVRXGQqLS1m6jxXiByZ9UaKcTNELwCDQQHousGd2h,FH9NAaJDPaUyLBmJZasx2Jc7zjQGX2c4bEJqqGhYpump,1,ok,40.0,Low Liquidity|Copycat token,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,HLGhxWvKXrFWwQrfBaYMxJpPaW8f5L4g9dJM2ycWqP18,3Xwof4TPcVwBYdUYveHgNKxcEGveGSmSECXxSvGLpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-17T21:05:38Z,5AXYhi4KLyrnfdB268a7ZVpXWviqHEAZFYYgLNqd4wbk,CdCq9QJZhemH9GYnf2tfKSCmBjHDvQMQVtW81zSfA1ku,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
