@@ -20079,3 +20079,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-12-18T05:59:16Z,Gc3bYjEivoRWC98TRY5DFvb75453CRVNbmJgx2vVdvPA,9TysMmxGEkZRRrHpwsyJjGCK8wbQjHEVfu7py5ZqHKAi,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
 2026-12-18T05:59:16Z,CxQQ2rznqk7uzBqnVUyZuh63aGkid4xoDHZRsbKVVBWY,FCbP8KaMhdK4oywM657TXVnEqfuJe6Luz48JNSPCpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
 2026-12-18T05:59:16Z,EHqdwodksPQYhp8SnexEhXGyzFZYTWg8baNKheBRQcE4,GvxugcWpJWLAqBajK7taVbvfXGNN2WvwvqWCBcUtWeuV,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,BeRCHSC1peh2YmZHDLp7BaQqDkBxd49Q79R5H6pnYdMp,Cz3LEhsv5enHmwomeZG5JUcvNU7rRK52oXkkrm3Tpump,1,ok,54.0,High market cap per holder|High holder correlation,0,0,0.23314059670170637,0.7053,100.0,732449972067.0,0,0,0,0,20,0.07324552438047942,0.522,4140.0,pump_fun_amm,Pump.Fun,4,,ok,0,0,,0,0,0,0,0
+2026-12-18T06:09:02Z,5kfYZgfF15usZ7UGpv7qYrj5tPJ2bKLvCz9ajihWVytv,4CmauFcqCoVSV648oSwTbDJiQaX8SqXbugzWKRa5pump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,ok,0,0,,0,0,0,0,0
+2026-12-18T06:09:02Z,4iFNu3C1QewwJTLMrgDP2CMfoXVW3m9fQDyrz84n6HT3,BboD2ZxZQTQKQyqpTNdYRgbWSG4kmYH4odpug2YQpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,WnWzv4FWNK9BycZpCPHwrd4gGGodzHGYW6JYnCQ2Pgk,6q3bzFAZySsu7f4j7L3ozbd65kGt7ScomHd8JD4kpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,DwGDgmt4nUjsR6MCL7euSkkMutoyjFUMYWDW2Nr2GrNY,4XGPM7LJDx7jxbKHnuEW5sSquKVfXL5ERJZocSqBpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,BfUchvQBypayBLd8rnZuP4YE6rrhpMUt8cykhnfq2qec,5syMrTKYMcTwmTSiQ5Y7SHWeJSHab5MGH3MSWWUYpump,1,ok,40.0,Low Liquidity|Copycat token,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,5e9UiBiZVsbJh3xHhXov5jSVnT6GD3RXFF1L8hF178K1,DebY1eQzFngNdM3AdLT8rA5tFMibouRjLc2g33CNnfPJ,1,ok,40.0,Low Liquidity|Copycat token,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,7dGTDMkfEBthhpFfpJCcEQid4LZiVn6NfrUkVdD8s1Z6,Cy86fDGMaKPbkTxHPh1bwmZC43JZcbpMJVPn9gSaDwar,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,EHB9g4PLwrNJvifBVijPvJXUmk4g149pDr3PCtR9pvqf,8hHm3u87d2yGVcrVHxAnHigXfBsrDhVaa3BvgtFjpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,5JhMVPLJqYVDrXbMDmT6ujEF7uWPEzjrdogJsge3NLSy,8EtLy7w155U21Ax4d1gT5UM11E63YrB1hS9nuHiapump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,GojapkRCQ3sekgSbzxsivh2NHqzJSskU8TyUYHVUmoeG,95FKAmsZy9PfQmcCx7edm34JzZpea3BqFCM5wvndpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T06:09:02Z,3AcYaq1QWFKaQx2V5Jn8hBtMbtsoZywwDJmWtydsNiaH,HyCMGfz7SFzSZLBfeXvwzB9ckMxvWxDNQ7uQ8DWiSuBZ,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
