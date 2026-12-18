@@ -20019,3 +20019,15 @@ ts,address,token,attempt,rc_status,rc_score,rc_risks,rc_mint_auth,rc_freeze_auth
 2026-12-17T21:25:41Z,9Vdn8Gk1sAMWNLnoE8ELBrXXdnuXK3noVXW76y1iuCbd,35j8b2i4KgwfjFxrf9x6oPANNAUdJvpge6JHyui2pump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
 2026-12-17T21:25:41Z,FersHRDU4QuRxRF3avaK691xh8koQ6cy3wkQhSjVMxHm,F1f4eza8Lp8KWu62tFYPEq1fkBJaFhmTQ8ec9e6ipump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
 2026-12-17T21:25:41Z,9vKtxA74VicthJMAJo2oPpYUxLrh2BcaFYPFu9Mr1Vip,AuxfqyvHcyEfj13i1TBQZUR7pGCT6NboJdtJkRtFpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,JCHGdga8AwunwvpbBzenVRtgwxMbK5Db4dEjiFfTPUHq,8FV6fDDfD9WPtUNZbWLaK28h4syQVnQSD8my2YGBpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,uxento,0,,ok,0,0,,0,0,0,0,0
+2026-12-18T00:25:54Z,Diwt7LR4ikssWmsSnBrQFDpHhzgwKVQokHtwncNaQKUz,9wEhRdnoNWDxxXB1WYWytJB5tyC2kGyKmPPGzKxEpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,uxento,0,,ok,0,0,,0,0,0,0,0
+2026-12-18T00:25:54Z,EK3ZUZ7WNT7HU7wq7NWRaHLCX3iB6SHcmx8TCpaEGF3v,6p7VV5dKc1jekH98Z4Rn263WMgpH1CxFtHVqoPo6pump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,uxento,0,,ok,0,0,,0,0,0,0,0
+2026-12-18T00:25:54Z,9HvfNi8S7pZh7JFjzhVd7hhmi4ArQzduKiUT9D6f5xQL,DMTsVwssPwYnkABoJwfy2k4k3F1FQYeT3NHc1uHTpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,ok,0,0,,0,0,0,0,0
+2026-12-18T00:25:54Z,3LNmY2MzZPckyK9SirSmYedETQwnvZ6X6WpnJyfZCSjg,EJbWcveAfN3VWvKKjXpJ43NRh3xYC4Ldw14P9n79pump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,6SjADzDjf7YqQPdFVVmetPG6DaxkRCT8atzk6uHs7GeL,2bqaCL4m4A6jML1U5P5WaZN22Y5Vr5cMnDJfiiWJpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,8cSwCKY5mfJY78XkDWa3eKSgrMLRvxVBD4nBfcEbA921,2L3HBfR4uS4qd3EG4YKm6kozmJnZKypjjJz6cx8MoQrQ,1,ok,36.0,Low Liquidity|Missing file metadata,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,Efzn5TizgY9iC6ueVd9FfTzUdeSkGYZh24b8XAwtmqCE,EiCNMuvbjntt28z2vtLq688B9Qu3wtKTBe8cNPio6Rdp,1,ok,36.0,Low Liquidity|Missing file metadata,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,74sZoWZpq3Hwnx9vpgESqa3Qenc79VkbBEWF9dnddEbY,CAWmQoJ2zNZb41pt3qPAEGuM8N4swp9pyadgqFYen4HF,1,ok,36.0,Low Liquidity|Missing file metadata,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,7muwx4Ly1RrnvLdccbVVHf6gsaka1FXgxQvfXH5DhHJD,2iyeFTrga5SfGShUE3PYaBvDXVFqdWqbcbAJibp5vw7L,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,6mq1Mh2qRU3vHMfgmihquN1duNTGgkZAcyGTK7Z7MoGy,AaLgSYgozBKK7buQJXCSekC4wShssVXgE1MYTEHSpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
+2026-12-18T00:25:54Z,6MidSBNyeTSXChNR49eUPJkHEtVAvZyV29sHScR3cVJV,A7msMRfsHvnhaakG9sw4ipoqS5zZwqecgQb9f56Bpump,1,ok,34.0,Low Liquidity,0,0,,,,0.0,0,0,1,0,0,,,0.0,,unknown,0,,empty,,,,,,,,
