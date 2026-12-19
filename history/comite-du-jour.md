@@ -1,9 +1,10 @@
-# Comité du 2026-12-17 (données jusqu'au 2026-12-17)
+# Comité du 2026-12-18 (données jusqu'au 2026-12-18)
 
 Papier seulement. Seuils écrits d'avance : annees_pos_min=5, dd_max=-0.25, annee_recente_min=-0.12, trades_an_max=25, meme_crypto_max=3
 
 | Compte | Position | Objections du Sceptique | Décision du Chef |
 |---|---|---|---|
+| X-ETH | long 0.45 | baisse max -41% sous -25% | GO papier, taille réduite |
 | A-BTC | plat | — | Attendre (à plat) |
 | A-ETH | plat | — | Attendre (à plat) |
 | A-XRP | plat | — | Attendre (à plat) |
@@ -16,7 +17,6 @@ Papier seulement. Seuils écrits d'avance : annees_pos_min=5, dd_max=-0.25, anne
 | B-XRP | plat | seulement 4/8 années positives | Attendre (à plat) |
 | C-BNB | plat | BNB : pas de prix sur Crypto.com, forward impossible aujourd'hui | Attendre (à plat) |
 | D-ETH | plat | baisse max -26% sous -25% | Attendre (à plat) |
-| X-ETH | plat | baisse max -41% sous -25% | Attendre (à plat) |
 | A-SOL | plat | seulement 4/7 années positives; baisse max -27% sous -25% | Attendre (à plat) |
 | B-BTC | plat | baisse max -36% sous -25%; ne bat pas BTC 50 % vol | Attendre (à plat) |
 | C-ETH | plat | baisse max -35% sous -25%; mauvaise année récente (-24%) | Attendre (à plat) |
@@ -30,4 +30,4 @@ Papier seulement. Seuils écrits d'avance : annees_pos_min=5, dd_max=-0.25, anne
 | X-SOL | plat | seulement 1/7 années positives; baisse max -35% sous -25%; mauvaise année récente (-13%) | Attendre (à plat) |
 | X-BNB | plat | seulement 2/8 années positives; baisse max -55% sous -25%; mauvaise année récente (-15%); BNB : pas de prix sur Crypto.com, forward impossible aujourd'hui | Attendre (à plat) |
 
-Le Trader ne reçoit que les lignes GO papier (0). Les ordres réels restent à toi, à la main, après les 7 portes.
+Le Trader ne reçoit que les lignes GO papier (1). Les ordres réels restent à toi, à la main, après les 7 portes.
