@@ -2,13 +2,13 @@
 
 Règle : achat de 100 $ papier quand les achats 1 h dépassent les ventes 1 h (liquidité au moins 2 000 $, au moins 5 achats). À x2 on vend 90 %, 10 % reste en attente, vérifié chaque jour, réinvestissement d'une partie du profit si le prix tient encore x2. Coûts supposés 2 % par côté, prix relevé toutes les 5 minutes (un x2 qui retombe entre deux relevés est manqué).
 
-Positions : 3133 (ouvertes 16, en attente 10 % 11, fermées 3106).
-Ont doublé : 131 sur 3133 (4%).
-Gain/perte papier total : -50335 $ sur 313300 $ misés (-16.1% par position). Positions ouvertes évaluées au dernier prix.
+Positions : 3134 (ouvertes 16, en attente 10 % 11, fermées 3107).
+Ont doublé : 131 sur 3134 (4%).
+Gain/perte papier total : -50352 $ sur 313400 $ misés (-16.1% par position). Positions ouvertes évaluées au dernier prix.
 
 | ratio achats/ventes | positions | ont doublé | gain moyen par 100 $ | pire |
 |---|---|---|---|---|
-| 1–1.5 | 793 | 19 (2%) | -88.8 $ | -100 $ |
+| 1–1.5 | 794 | 19 (2%) | -88.7 $ | -100 $ |
 | 1.5–2 | 675 | 26 (4%) | -91.5 $ | -100 $ |
 | 2–3 | 617 | 28 (5%) | -80.5 $ | -100 $ |
 | 3–+ | 1048 | 58 (6%) | +125.4 $ | -100 $ |
