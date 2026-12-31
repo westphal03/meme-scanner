@@ -4,12 +4,12 @@ Règle : achat de 100 $ papier quand les achats 1 h dépassent les ventes 1 h (l
 
 Positions : 3378 (ouvertes 13, en attente 10 % 14, fermées 3351).
 Ont doublé : 146 sur 3378 (4%).
-Gain/perte papier total : -72781 $ sur 337800 $ misés (-21.5% par position). Positions ouvertes évaluées au dernier prix.
+Gain/perte papier total : -72824 $ sur 337800 $ misés (-21.6% par position). Positions ouvertes évaluées au dernier prix.
 
 | ratio achats/ventes | positions | ont doublé | gain moyen par 100 $ | pire |
 |---|---|---|---|---|
 | 1–1.5 | 847 | 19 (2%) | -90.5 $ | -100 $ |
-| 1.5–2 | 726 | 27 (4%) | -91.6 $ | -100 $ |
+| 1.5–2 | 726 | 27 (4%) | -91.7 $ | -100 $ |
 | 2–3 | 658 | 34 (5%) | -80.2 $ | -100 $ |
 | 3–+ | 1147 | 66 (6%) | +107.4 $ | -100 $ |
 
